@@ -1,0 +1,104 @@
+{
+    "teachers": {
+        "teacher_001": {
+            "id": "teacher_001",
+            "username": "johnsmith",
+            "name": "John Smith",
+            "email": "john.smith@school.edu",
+            "password": "password123",
+            "createdAt": 1768608000000,
+            "teaching": {
+                "class_001": {
+                    "subject_001": true
+                }
+            }
+        }
+    },
+    "students": {
+        "student_001": {
+            "id": "student_001",
+            "studentIdDisplay": "STU2024001",
+            "name": "Alice Johnson",
+            "email": "alice.johnson@school.edu",
+            "password": "password123",
+            "classId": "class_001",
+            "createdAt": 1768608000000
+        },
+        "student_002": {
+            "id": "student_002",
+            "studentIdDisplay": "STU2024002",
+            "name": "Bob Smith",
+            "email": "bob.smith@school.edu",
+            "password": "password123",
+            "classId": "class_001",
+            "createdAt": 1768608000000
+        }
+    },
+    "classes": {
+        "class_001": {
+            "id": "class_001",
+            "name": "Grade 10 - Section A",
+            "createdAt": 1768608000000
+        }
+    },
+    "subjects": {
+        "subject_001": {
+            "id": "subject_001",
+            "name": "Mathematics",
+            "description": "Algebra, Geometry, and Calculus fundamentals",
+            "createdAt": 1768608000000
+        }
+    },
+    "modules": {
+        "module_001": {
+            "id": "module_001",
+            "name": "Algebra Basics",
+            "description": "Introduction to algebraic expressions and equations",
+            "subjectId": "subject_001",
+            "createdAt": 1768608000000
+        },
+        "module_002": {
+            "id": "module_002",
+            "name": "Geometry Fundamentals",
+            "description": "Basic shapes, angles, and theorems",
+            "subjectId": "subject_001",
+            "createdAt": 1768608000000
+        }
+    },
+    "homework": {
+        "homework_001": {
+            "id": "homework_001",
+            "title": "Algebra Practice",
+            "description": "Complete exercises 1-10 from chapter 3",
+            "classId": "class_001",
+            "subjectId": "subject_001",
+            "moduleId": "module_001",
+            "teacherId": "teacher_001",
+            "totalQuestions": 2,
+            "totalMarks": 20,
+            "deadline": 1737504000000,
+            "isPublished": true,
+            "createdAt": 1768608000000,
+            "questions": {
+                "q1": {
+                    "id": "q1",
+                    "order": 1,
+                    "questionText": "What is 2 + 2?",
+                    "questionType": "objective",
+                    "marks": 10,
+                    "answerKey": "4"
+                },
+                "q2": {
+                    "id": "q2",
+                    "order": 2,
+                    "questionText": "Solve for x: 2x + 5 = 15",
+                    "questionType": "objective",
+                    "marks": 10,
+                    "answerKey": "x = 5"
+                }
+            }
+        }
+    },
+    "submissions": {},
+    "analytics": {}
+}
